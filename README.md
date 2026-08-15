@@ -156,9 +156,11 @@ opencode
 
 ## 7) ✅ Test the Setup
 
-A sample prompt is available in [prompt.md](prompt.md).
+1. A sample prompt is available in [prompt.md](prompt.md)
+2. Open that file and use it to test whether your AgentRouter setup is working correctly
+3. If everything works, you should see responses from your selected model
 
-Open that file and use it to test whether your AgentRouter setup is working correctly.
+![OpenCode test setup success](./images/image-5.png)
 
 ---
 
