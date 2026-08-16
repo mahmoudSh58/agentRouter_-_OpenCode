@@ -63,7 +63,8 @@ This installs the OpenCode CLI globally.
 Open the config file in VS Code:
 
 ```powershell
-code ~/.config/opencode/opencode.jsonc
+cd ~
+code .config/opencode/opencode.jsonc
 ```
 
 Replace the file content with the following:
@@ -113,7 +114,8 @@ Replace the file content with the following:
 Open the auth file:
 
 ```powershell
-code ~/.local/share/opencode/auth.json
+cd ~
+code .local/share/opencode/auth.json
 ```
 
 Add your keys like this:
